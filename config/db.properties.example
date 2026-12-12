@@ -1,0 +1,7 @@
+# Salin file ini menjadi db.properties, lalu sesuaikan dengan MySQL/MariaDB lokal.
+db.url=jdbc:mysql://localhost:3306/sipeka_bansos?useSSL=false&serverTimezone=Asia/Jakarta&allowPublicKeyRetrieval=true
+db.username=root
+db.password=
+
+# Set true hanya jika ingin membuat satu akun/data dummy warga otomatis.
+app.seed-demo-resident=false
